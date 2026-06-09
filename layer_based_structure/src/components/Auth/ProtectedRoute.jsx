@@ -4,7 +4,7 @@ import { Navigate } from 'react-router-dom';
 
 function ProtectedRoute({children,allowedRoles}) {
     const user ={login: true, role: "user"};
-if(!user.login){
+if(!user?.login){
     return <Navigate to="/signin" replace />
 }
 
